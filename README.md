@@ -1,6 +1,6 @@
 # Professional Portfolio Template
 
-A reusable, responsive portfolio template built with HTML, CSS, and TypeScript. The website contains placeholders only. This README holds the assessment guide and AI declaration template so those instructions do not appear on the public-facing site.
+A responsive portfolio built with HTML, CSS, and TypeScript. The profile and first three sections contain personal content; evidence placeholders and later sections still need to be completed. This README holds the assessment guide and AI declaration template so those instructions do not appear on the public-facing site.
 
 ## Run locally
 
@@ -11,14 +11,18 @@ A reusable, responsive portfolio template built with HTML, CSS, and TypeScript. 
 
 Re-run the build after changing the TypeScript. The site is static and needs no server-side code.
 
+Sections fade in as you scroll; the effect is disabled when reduced motion is enabled.
+
+The site uses the Technology font from the blog project. Its [licence](assets/fonts/technology-license.txt) restricts commercial use and distribution; ensure you have the necessary permission before publishing the portfolio.
+
 ## Personalise the website
 
 - Replace all bracketed placeholders with accurate details in your own professional voice.
-- Add a professional photograph and useful project images or screenshots. Replace the placeholder LinkedIn, email, CV, and optional GitHub links.
+- Add a professional photograph and useful evidence images or screenshots. Replace the placeholder LinkedIn, email, CV, and optional GitHub links.
 - Keep the required LinkedIn link visible, and add professional contact details and a CV/resume if appropriate.
-- Replace, duplicate, or remove project cards to show your own work. Make sure each project explains your contribution and links to relevant evidence.
 - Add appropriate image descriptions, check that links work, and review keyboard access, contrast, mobile layout, and print/PDF output.
 - Delete the copy of any placeholder or personal files you do not want to include in your final portfolio folder.
+- The linked CV and photograph are included in `assets` and will be publicly accessible if the portfolio is published. Review them and the contact details before publishing.
 
 ## Assessment guide
 
@@ -35,7 +39,7 @@ The brief recommends **1,500–2,000 words total**, excluding evidence, screensh
 | Where Am I Going Next? | 10% | 200–300 words. Set three to five realistic, measurable goals for the next 12 months. Explain actions, target dates, and how you will measure success. Reflect on your evolving professional identity, the impression you want to make on employers, and areas of your profile still to develop. |
 | Reading and resource list | — | Include five to ten relevant books, podcasts, professional blogs, industry newsletters, technical documentation, websites/courses, career resources, or community events. Add brief annotations; the list is excluded from the word count. |
 
-Projects is an optional showcase between Learn More and What I Learned From Others. The website numbers every section in its display order; the weighted rubric still covers the seven required sections listed above.
+The website numbers the seven required sections in their display order.
 
 The section-level word recommendations do not add up consistently to the total, and the speaker-reflection estimate is also inconsistent. Prioritise thoughtful reflection over padding and check with your lecturer which guidance to follow.
 

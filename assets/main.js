@@ -1,8 +1,6 @@
 "use strict";
-const body = document.body;
 const menuButton = document.querySelector(".menu-toggle");
 const mobileMenu = document.querySelector(".mobile-menu");
-const themeButton = document.querySelector(".theme-toggle");
 const yearElement = document.querySelector("[data-current-year]");
 if (yearElement) {
     yearElement.textContent = String(new Date().getFullYear());
@@ -27,21 +25,6 @@ if (menuButton && mobileMenu) {
         }
     });
 }
-if (themeButton) {
-    const savedTheme = localStorage.getItem("portfolio-theme");
-    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    const setTheme = (isDark) => {
-        body.classList.toggle("dark-theme", isDark);
-        themeButton.setAttribute("aria-pressed", String(isDark));
-        themeButton.setAttribute("aria-label", isDark ? "Switch to light colour theme" : "Switch to dark colour theme");
-    };
-    setTheme(savedTheme ? savedTheme === "dark" : prefersDark);
-    themeButton.addEventListener("click", () => {
-        const isDark = !body.classList.contains("dark-theme");
-        setTheme(isDark);
-        localStorage.setItem("portfolio-theme", isDark ? "dark" : "light");
-    });
-}
 const sectionLinks = document.querySelectorAll(".desktop-nav a[href^='#'], .mobile-menu a[href^='#']");
 const sections = document.querySelectorAll("main section[id]");
 if ("IntersectionObserver" in window) {
@@ -62,4 +45,18 @@ if ("IntersectionObserver" in window) {
         });
     }, { rootMargin: "-30% 0px -60% 0px" });
     sections.forEach((section) => sectionObserver.observe(section));
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.remove("reveal-pending");
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { rootMargin: "0px 0px -5% 0px" });
+    sections.forEach((section) => {
+        if (!section.matches(".hero") && section.getBoundingClientRect().top >= window.innerHeight) {
+            section.classList.add("reveal-pending", "reveal-ready");
+            revealObserver.observe(section);
+        }
+    });
 }
