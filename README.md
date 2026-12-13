@@ -6,12 +6,12 @@ A responsive portfolio built with HTML, CSS, and TypeScript. The portfolio text 
 
 1. Install Node.js if it is not already installed.
 2. In this folder, run `npm install`.
-3. Run `npm run build` to compile `src/main.ts` to `assets/main.js`.
+3. Run `npm run build` to compile `src/main.ts` to `assets/main.js` and generate the deployable site in `public`.
 4. Open `index.html` in a browser, or use VS Code's Live Server extension.
 
 Re-run the build after changing the TypeScript. The site is static and needs no server-side code.
 
-For Vercel, use the **Other** framework preset. The build runs TypeScript through Node so it works even when the checked-in executable shim has Windows permissions. With no `public` directory, Vercel serves the project root.
+Vercel uses the **Other** framework preset and deploys the generated `public` folder. The build runs TypeScript through Node so it works even when the checked-in executable shim has Windows permissions. The build replaces `public` each time; keep original files outside it. Assets are copied for publication except DOCX files.
 
 The arcade-inspired interface includes a decorative CD in the profile card, an animated blue status bar, individual window reveals, and a reading-progress indicator. The header navigation links to each section. Animations are on by default, including when reduced motion is requested; the header's Animations button can turn effects off or back on for the current visit.
 
