@@ -1,6 +1,6 @@
 # Professional Portfolio Template
 
-A responsive portfolio built with HTML, CSS, and TypeScript. The profile and first three sections contain personal content; evidence placeholders and later sections still need to be completed. This README holds the assessment guide and AI declaration template so those instructions do not appear on the public-facing site.
+A responsive portfolio built with HTML, CSS, and TypeScript. The portfolio text and photographs are populated. This README holds the assessment guide and AI declaration template so those instructions do not appear on the public-facing site.
 
 ## Run locally
 
@@ -11,18 +11,26 @@ A responsive portfolio built with HTML, CSS, and TypeScript. The profile and fir
 
 Re-run the build after changing the TypeScript. The site is static and needs no server-side code.
 
-Sections fade in as you scroll; the effect is disabled when reduced motion is enabled.
+The arcade-inspired interface includes a decorative CD in the profile card, an animated blue status bar, individual window reveals, and a reading-progress indicator. The header navigation links to each section. Animations are on by default, including when reduced motion is requested; the header's Animations button can turn effects off or back on for the current visit.
+
+The site links to the supplied PDF CV in `assets`. Earlier editable DOCX copies are also retained there.
 
 The site uses the Technology font from the blog project. Its [licence](assets/fonts/technology-license.txt) restricts commercial use and distribution; ensure you have the necessary permission before publishing the portfolio.
 
 ## Personalise the website
 
-- Replace all bracketed placeholders with accurate details in your own professional voice.
-- Add a professional photograph and useful evidence images or screenshots. Replace the placeholder LinkedIn, email, CV, and optional GitHub links.
+- Review the text and target dates for accuracy, including the year for each goal.
+- Add any evidence needed for the assessment.
 - Keep the required LinkedIn link visible, and add professional contact details and a CV/resume if appropriate.
 - Add appropriate image descriptions, check that links work, and review keyboard access, contrast, mobile layout, and print/PDF output.
 - Delete the copy of any placeholder or personal files you do not want to include in your final portfolio folder.
-- The linked CV and photograph are included in `assets` and will be publicly accessible if the portfolio is published. Review them and the contact details before publishing.
+- The linked CV and photographs are included in `assets` and will be publicly accessible if the portfolio is published. Review them and the contact details before publishing.
+
+### Add photographs
+
+The speaker portraits and event/activity photographs are in `index.html`. To replace one, put the new image in `assets` and update its `<img>` source and description. Keep the enclosing frame and caption. Use photographs you have permission to publish.
+
+The Assignment Toolkit quiz result is included in the portfolio. The supplied information does not confirm completion of the Library Skills Programme; add that information and evidence only if accurate before submission.
 
 ## Assessment guide
 
