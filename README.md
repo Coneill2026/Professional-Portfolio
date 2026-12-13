@@ -11,6 +11,8 @@ A responsive portfolio built with HTML, CSS, and TypeScript. The portfolio text 
 
 Re-run the build after changing the TypeScript. The site is static and needs no server-side code.
 
+For Vercel, use the **Other** framework preset. The build runs TypeScript through Node so it works even when the checked-in executable shim has Windows permissions. With no `public` directory, Vercel serves the project root.
+
 The arcade-inspired interface includes a decorative CD in the profile card, an animated blue status bar, individual window reveals, and a reading-progress indicator. The header navigation links to each section. Animations are on by default, including when reduced motion is requested; the header's Animations button can turn effects off or back on for the current visit.
 
 The site links to the supplied PDF CV in `assets`. Earlier editable DOCX copies are also retained there.
